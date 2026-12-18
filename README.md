@@ -1,5 +1,7 @@
 # Fleet maintenance and fuel predictor
 
+**[Try the demo](https://donalddlawrence.com/fleet-maintenance.html)** — Flags weekly inspection priorities and fuel overspend using simulated fleet records and real EIA diesel prices.
+
 A working prototype that tells a fleet's shop which trucks to check this week, and tells operations which trucks are burning more fuel than they should.
 
 > Demo data: the 60 trucks, drivers, miles and repairs in this repo are simulated. Diesel prices are real (EIA). See "Data" below.
