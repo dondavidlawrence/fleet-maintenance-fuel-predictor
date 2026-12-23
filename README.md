@@ -93,3 +93,5 @@ dashboard/template.html              dashboard page template
 dashboard/index.html                 built dashboard
 output/results.json                  every metric and table the dashboard shows
 ```
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/a045d04b-22c1-4c9a-aa24-d3c02888fcc2" />
