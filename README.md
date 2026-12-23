@@ -2,6 +2,10 @@
 
 **[Try the demo](https://donalddlawrence.com/fleet-maintenance.html)** — Flags weekly inspection priorities and fuel overspend using simulated fleet records and real EIA diesel prices.
 
+![Fleet maintenance demo screenshot: simulated truck breakdown risk ranking and selected truck MPG and fault-code traces.](docs/live-demo-screenshot-2026-12-22.jpg)
+
+*Live demo screenshot: simulated fleet records and model estimates, not actual breakdown risk or savings.*
+
 A working prototype that tells a fleet's shop which trucks to check this week, and tells operations which trucks are burning more fuel than they should.
 
 > Demo data: the 60 trucks, drivers, miles and repairs in this repo are simulated. Diesel prices are real (EIA). See "Data" below.
@@ -93,5 +97,3 @@ dashboard/template.html              dashboard page template
 dashboard/index.html                 built dashboard
 output/results.json                  every metric and table the dashboard shows
 ```
-
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/a045d04b-22c1-4c9a-aa24-d3c02888fcc2" />
