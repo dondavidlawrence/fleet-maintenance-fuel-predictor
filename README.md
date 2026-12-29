@@ -97,3 +97,7 @@ dashboard/template.html              dashboard page template
 dashboard/index.html                 built dashboard
 output/results.json                  every metric and table the dashboard shows
 ```
+
+## Ownership and permissions
+
+Project by Donald Lawrence. © 2026 Donald Lawrence, to the extent protected by applicable law. All rights reserved except as expressly licensed or otherwise permitted by law. Publicly available for portfolio review and exploration; sharing a link is welcome. There is no general license to reproduce, redistribute or commercialize protectable original material. Existing licenses, third-party terms, GitHub's terms and lawful uses remain unaffected. For reuse permissions or a commercial pilot, see [portfolio ownership and permissions](https://donalddlawrence.com/permissions.html).
